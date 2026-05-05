@@ -1,0 +1,27 @@
+[2026-05-05 08:27:51] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:27:51] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:29:47] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:29:47] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:35:30] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:35:30] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:35:43] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:35:43] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:38:02] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:38:02] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:38:04] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:38:04] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:52:06] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:52:06] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:52:07] FATAL DB : SQLSTATE[HY000] [2054] The server requested authentication method unknown to the client [auth_gssapi_client]
+[2026-05-05 08:52:07] RUNTIME ERROR : Impossible de se connecter à la base de données. Contactez l'administrateur.
+[2026-05-05 08:55:45] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-05-05 08:56:10] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-05-05 08:57:07] LOGIN FAIL — mauvais mot de passe : lucas.dupont@email.fr
+[2026-05-05 08:58:09] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-05-05 09:02:27] LOGIN FAIL — mauvais mot de passe : thomas.lefebvre@fitmanager.fr
+[2026-05-05 09:02:50] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-05-05 09:06:58] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-05-05 09:14:57] LOGIN OK — sophie.marchand@fitmanager.fr (role:coach)
+[2026-05-05 09:16:51] LOGIN OK — lucas.dupont@email.fr (role:member)
+[2026-05-05 09:32:56] RUNTIME ERROR : SQLSTATE[42S22]: Column not found: 1054 Champ 'np.calories_target' inconnu dans SELECT
+[2026-05-05 09:43:56] LOGIN OK — sophie.marchand@fitmanager.fr (role:coach)

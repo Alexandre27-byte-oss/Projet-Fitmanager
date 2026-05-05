@@ -1,0 +1,158 @@
+/* =============================================
+   FitManager — app.css
+   Styles complémentaires à Bootstrap 5.3
+   ============================================= */
+
+/* --- Variables -------------------------------- */
+:root {
+  --fm-sidebar-width: 240px;
+  --fm-primary: #0d6efd;
+  --fm-surface: #f8f9fa;
+  --fm-radius: .5rem;
+}
+
+/* --- Base ------------------------------------ */
+body {
+  background-color: var(--fm-surface);
+  font-size: .9rem;
+}
+
+/* --- Navbar ---------------------------------- */
+.navbar-brand span {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* --- Cards ----------------------------------- */
+.card {
+  border-radius: var(--fm-radius) !important;
+}
+
+.hover-lift {
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1) !important;
+}
+
+/* --- Stat cards dashboard ------------------- */
+.stat-card {
+  border-radius: var(--fm-radius);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+/* --- Tables ---------------------------------- */
+.table th {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: #6c757d;
+  border-top: none;
+}
+
+/* --- Badges ---------------------------------- */
+.badge {
+  font-weight: 500;
+}
+
+/* --- Pagination ------------------------------ */
+.pagination {
+  margin-top: 1.5rem;
+}
+
+/* --- Forms ----------------------------------- */
+.form-label {
+  font-weight: 500;
+  font-size: .875rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 0 .2rem rgba(13,110,253,.15);
+}
+
+/* --- Feeling selector (performances) --------- */
+.feeling-btn {
+  cursor: pointer;
+  transition: transform .1s;
+}
+
+.feeling-btn input[type="radio"] {
+  display: none;
+}
+
+.feeling-btn input[type="radio"]:checked + span {
+  outline: 3px solid var(--fm-primary);
+  border-radius: .375rem;
+  padding: 2px;
+}
+
+.feeling-btn span {
+  font-size: 1.8rem;
+  display: inline-block;
+}
+
+.feeling-btn:hover span {
+  transform: scale(1.2);
+}
+
+/* --- Flash messages -------------------------- */
+.alert {
+  border-radius: var(--fm-radius);
+}
+
+/* --- Login page ------------------------------ */
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d6efd22 0%, #19875422 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* --- Member photo ----------------------------- */
+.member-avatar {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #dee2e6;
+}
+
+/* --- Status indicator dots ------------------- */
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+.status-dot.active   { background: #198754; }
+.status-dot.inactive { background: #dc3545; }
+
+/* --- Charts container ----------------------- */
+.chart-container {
+  position: relative;
+  min-height: 200px;
+}
+
+/* --- Responsive adjustments ----------------- */
+@media (max-width: 576px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  h1.h3 {
+    font-size: 1.1rem;
+  }
+}
