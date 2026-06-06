@@ -25,3 +25,10 @@
 [2026-05-05 09:16:51] LOGIN OK — lucas.dupont@email.fr (role:member)
 [2026-05-05 09:32:56] RUNTIME ERROR : SQLSTATE[42S22]: Column not found: 1054 Champ 'np.calories_target' inconnu dans SELECT
 [2026-05-05 09:43:56] LOGIN OK — sophie.marchand@fitmanager.fr (role:coach)
+[2026-06-06 13:17:01] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-06-06 13:17:05] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-06-06 13:17:35] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-06-06 13:18:03] LOGIN FAIL — mauvais mot de passe : lucas.dupont@email.fr
+[2026-06-06 13:47:05] LOGIN FAIL — email inconnu : coach@example.com
+[2026-06-06 13:50:06] LOGIN FAIL — mauvais mot de passe : sophie.marchand@fitmanager.fr
+[2026-06-06 14:01:14] LOGIN OK — lucas.dupont@email.fr (role:member)

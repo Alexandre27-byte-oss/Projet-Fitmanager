@@ -6,11 +6,11 @@ Application web de gestion d'une salle de musculation, développée dans le cadr
 
 ## 📋 Prérequis
 
-| Composant | Version minimale |
-|-----------|-----------------|
-| PHP | 8.2+ |
-| MySQL | 8.0+ |
-| Apache | 2.4+ (mod_rewrite activé) |
+| Composant  | Version minimale           |
+| ---------- | -------------------------- |
+| PHP        | 8.2+                       |
+| MySQL      | 8.0+                       |
+| Apache     | 2.4+ (mod_rewrite activé)  |
 | Navigateur | Chrome/Firefox/Edge récent |
 
 > Compatible avec XAMPP 8.2, WAMP 3.3 ou un serveur Linux Ubuntu 22.04.
@@ -81,13 +81,13 @@ chmod 775 public/img/uploads   # Linux uniquement
 
 ## 🔑 Comptes de test
 
-| Rôle | Email | Mot de passe |
-|------|-------|-------------|
-| Coach | sophie.marchand@fitmanager.fr | Fitmanager2025! |
-| Coach | thomas.lefebvre@fitmanager.fr | Fitmanager2025! |
-| Adhérent | lucas.dupont@email.fr | Fitmanager2025! |
-| Adhérent | emma.bernard@email.fr | Fitmanager2025! |
-| Adhérent | maxime.girard@email.fr | Fitmanager2025! |
+| Rôle     | Email                         | Mot de passe |
+| -------- | ----------------------------- | ------------ |
+| Coach    | sophie.marchand@fitmanager.fr | secret       |
+| Coach    | thomas.lefebvre@fitmanager.fr | secret       |
+| Adhérent | lucas.dupont@email.fr         | secret       |
+| Adhérent | emma.bernard@email.fr         | secret       |
+| Adhérent | maxime.girard@email.fr        | secret       |
 
 ---
 
@@ -144,15 +144,15 @@ Le routing est géré via paramètre GET dans `public/index.php` :
 ?page=<module>&action=<action>&id=<id>
 ```
 
-| URL | Description |
-|-----|-------------|
-| `?page=dashboard` | Tableau de bord (rôle auto-détecté) |
-| `?page=members` | Liste adhérents (coach) |
-| `?page=members&action=create` | Créer adhérent |
-| `?page=workouts` | Séances |
-| `?page=performances` | Performances |
-| `?page=nutrition` | Plans nutritionnels |
-| `?page=logout` | Déconnexion |
+| URL                           | Description                         |
+| ----------------------------- | ----------------------------------- |
+| `?page=dashboard`             | Tableau de bord (rôle auto-détecté) |
+| `?page=members`               | Liste adhérents (coach)             |
+| `?page=members&action=create` | Créer adhérent                      |
+| `?page=workouts`              | Séances                             |
+| `?page=performances`          | Performances                        |
+| `?page=nutrition`             | Plans nutritionnels                 |
+| `?page=logout`                | Déconnexion                         |
 
 ---
 
@@ -171,11 +171,11 @@ Le routing est géré via paramètre GET dans `public/index.php` :
 
 Chargées depuis les CDN publics — aucune installation npm requise.
 
-| Bibliothèque | Version | Usage |
-|-------------|---------|-------|
-| Bootstrap | 5.3 | UI responsive |
-| Bootstrap Icons | 1.11 | Icônes |
-| Chart.js | 4.x | Graphiques progression |
+| Bibliothèque    | Version | Usage                  |
+| --------------- | ------- | ---------------------- |
+| Bootstrap       | 5.3     | UI responsive          |
+| Bootstrap Icons | 1.11    | Icônes                 |
+| Chart.js        | 4.x     | Graphiques progression |
 
 ---
 
